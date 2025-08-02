@@ -1,0 +1,26 @@
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:172.18.0.5 - - [02/Aug/2025 13:52:10] "GET / HTTP/1.0" 200 -
+INFO:werkzeug:172.18.0.5 - - [02/Aug/2025 13:52:10] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+INFO:root:New message: Şevval - selam
+INFO:werkzeug:172.18.0.5 - - [02/Aug/2025 13:52:19] "[32mPOST / HTTP/1.0[0m" 302 -
+INFO:werkzeug:172.18.0.5 - - [02/Aug/2025 13:52:19] "GET / HTTP/1.0" 200 -
+INFO:werkzeug:172.18.0.5 - - [02/Aug/2025 13:58:27] "GET / HTTP/1.0" 200 -
+INFO:werkzeug:172.18.0.5 - - [02/Aug/2025 13:58:29] "GET / HTTP/1.0" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:172.18.0.5 - - [02/Aug/2025 16:23:18] "GET / HTTP/1.0" 200 -
+INFO:root:New message: Naz - Hello again!
+INFO:werkzeug:172.18.0.5 - - [02/Aug/2025 16:23:28] "[32mPOST / HTTP/1.0[0m" 302 -
+INFO:werkzeug:172.18.0.5 - - [02/Aug/2025 16:23:28] "GET / HTTP/1.0" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.18.0.4:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
